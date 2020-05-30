@@ -1,0 +1,17 @@
+.QssFooter{
+    z-index:99;
+    bottom:0;
+    position:fixed;
+    width:99%;
+    display:flex;
+    flex-direction: row;
+    /*justify-content: space-around;*/
+    justify-content:flex-start;
+    align-content: center;
+    /*flex-wrap: wrap;*/
+    background: rgb(13,176,124);
+    background: -moz-linear-gradient(90deg, rgba(13,176,124,1) 0%, rgba(13,176,124,1) 28%, rgba(161,212,170,1) 100%);
+    background: -webkit-linear-gradient(90deg, rgba(13,176,124,1) 0%, rgba(13,176,124,1) 28%, rgba(161,212,170,1) 100%);
+    background: linear-gradient(90deg, rgba(13,176,124,1) 0%, rgba(13,176,124,1) 28%, rgba(161,212,170,1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#0db07c",endColorstr="#a1d4aa",GradientType=1); 
+}

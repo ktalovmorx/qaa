@@ -1,0 +1,10 @@
+/*Botones genericos*/
+.genericGreen{
+    background-color: #0DB07C;
+}
+
+.genericOrange{
+    background-color: #E8704F;
+    color:black;
+    border-color:transparent;
+}

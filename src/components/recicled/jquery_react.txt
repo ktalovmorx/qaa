@@ -1,0 +1,28 @@
+
+document.getElementById(`ulog_${i+1}`).addEventListener('click',this.test,true);
+
+        
+	/*Dentro de la funcion click THIS solo funciona para el objeto alque se dio click*/
+        $('.ulog').click(function(){
+            /*Obtenemos el valor del atributo username*/
+            let uname = this.attributes['username'].value;
+            /*Llamamos a la instancia para modificar el usuario.*/
+            setter(uname);
+        });
+
+
+
+        /*Crea una instancia de una funcion propia de este componenente.Esto porque dentro de JQUERY THIS no nos funcionara*/
+        let setter = this.setUserFromImage;
+        
+        for(var i=0;i<this.state.usuarios.length;i++){
+            try{
+                $(`#ulog_${i+1}`).click(function(){
+                    /*Obtenemos el valor del atributo username*/
+                    let username = this.attributes['username'].value;
+                    /*Llamamos a la instancia para modificar el usuario.*/
+                    setter(username);
+                });
+            }catch(err){
+            }
+        }

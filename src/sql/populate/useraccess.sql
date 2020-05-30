@@ -1,0 +1,3 @@
+INSERT INTO `useraccess` (`establishmentId`, `userId`, `userToken`, `userPrivilege`, `loginDate`, `userState`, `enableToSell`, `enableToActions`) VALUES
+('76098c34f89ced905055bc855814ee8789207edb', '54be2767d6802ea7c1bce2ae4f62b8484f3195f4', '$2b$12$5.7JHsoiNqCxCTQb8U8y4OryDnVSolMuZ1Ekx8wTKeoHr3xEPC1BO', 'basico', '2020-05-20 13:26:21', 1, 1, 1),
+('76098c34f89ced905055bc855814ee8789207edb', 'cb82a69b5986660870ffeadcf00ea6e461df8403', '$2b$12$Iod7c0KnK8iKR6jnIbFeZ.Lh.N/SZcYCnnH5WMlxVbt8bZK.TSmHO', 'administrador', '2020-05-20 13:36:08', 1, 1, 1);

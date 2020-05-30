@@ -1,0 +1,91 @@
+.LoginBlock{
+    display:flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content:center;
+    margin-top:10%;
+    margin-bottom:20%;
+    /*margin-left:25px;*/
+    border-radius:4px 4px 4px 4px;
+    background-color: transparent;
+    -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.75);
+    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.75);
+}
+
+.bodyCardLog{
+    background-color:white;
+    /*text-align: center;*/
+    padding:0px;
+    height:300px;
+    border-radius:0px 4px 4px 0px;
+    width:300px;
+}
+
+.greenHeader{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    width:250px;
+    border-radius:4px 0px 0px 4px;
+    background: rgb(1,108,75);
+    background: linear-gradient(90deg, rgba(1,108,75,1) 0%, rgba(17,149,111,1) 47%, rgba(3,179,141,1) 100%); 
+}
+
+.activeLogImage{
+    border-width:1px;
+    border-color:#E8704F;
+    border-style:dashed;
+}
+
+/*[id^='ulog']:hover{
+    border-width:1px;
+    border-color:rgba(105, 88, 84, 0.534);
+    border-style:dashed;
+    transition: 1s;
+    filter: grayscale(50%);
+}*/
+
+.ulog:hover{
+    border-width:1px;
+    border-color:rgba(105, 88, 84, 0.534);
+    border-style:dashed;
+    transition: 0.5s;
+    filter: grayscale(70%);
+    border-color: rgba(96, 121, 98, 0.2);
+}
+
+/*Color generico de botones*/
+.genericGreen{
+    background-color: #0DB07C;
+}
+
+.genericOrange{
+    background-color: #E8704F;
+    color:black;
+    border-color:transparent;
+}
+
+.overBack:hover{
+    transition: 1s;
+    transform: scale(0.98, 0.98);
+    filter: grayscale(5%);
+}
+
+#userLoginForm, #stablismentSelectForm{
+    -webkit-animation-name: fadeIn;
+    -webkit-animation-duration: 0.6s;
+    animation-name: fadeIn;
+    animation-duration: 0.6s
+}
+
+/*Animation for Login and Stablisment blocks*/
+@-webkit-keyframes fadeIn {
+    from {opacity: 0} 
+    to {opacity: 1}
+}
+  
+@keyframes fadeIn {
+    from {opacity: 0} 
+    to {opacity: 1}
+}
