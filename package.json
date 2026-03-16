@@ -12,7 +12,6 @@
     "bootstrap": "^4.5.0",
     "jquery": "^3.5.1",
     "jwt-decode": "^2.2.0",
-    "node-sass": "^4.14.1",
     "rc-easyui": "^1.1.16",
     "react": "^16.13.1",
     "react-custom-scrollbars": "^4.2.1",

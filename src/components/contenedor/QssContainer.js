@@ -1,10 +1,18 @@
 import React from 'react';
-import { withRouter} from "react-router-dom";
+import { withRouter,BrowserRouter, Switch, NavLink,} from "react-router-dom";
 import QssHeader from '../header/QssHeader.js';
 import QssFooter from '../footer/QssFooter.js';
 import { Scrollbars } from 'react-custom-scrollbars';
 
 import './index.scss';
+
+const Route = require("react-router-dom").Route;
+
+function Res({match}){
+  return (
+    <div>{match.params.moduleId}</div>
+  ) 
+}
 
 class QssContainer extends React.Component {
   constructor(props) {
@@ -74,23 +82,19 @@ class QssContainer extends React.Component {
                         </p>
                       </Scrollbars>
                     </div>
-                  
-
             </div>}
           </div>
 
           <div id='main'>
-
               <div className='content' style={{padding:'0px'}}>
-
                 <div className='header'>
                   <QssHeader action={this.toggleLeft}/>
                 </div>
-
                 <div className='contenido' style={{margin:'10px',height:'600px'}}>
                   <Scrollbars autoHide style={{height:'500px',padding:'0px'}}>
                     <h3>Main content</h3>
                       <br/>
+                      <Route path='/module/:moduleId' exact={true} strict component= {Res}></Route>
                       <p>
                         Nam accumsan eleifend metus at imperdiet. Mauris 
                         pellentesque ipsum nisi, et fringilla leo blandit sed. In 

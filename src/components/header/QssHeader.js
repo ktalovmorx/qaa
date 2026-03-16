@@ -8,9 +8,9 @@ import {getData} from './ApiFunctions.js';
 
 const Route = require("react-router-dom").Route;
 
-function Res(){
+function Res({match}){
   return (
-    <div>JA</div>
+    <div>{match.params.moduleId}</div>
   ) 
 }
 
@@ -23,7 +23,8 @@ class QssHeader extends React.Component{
 
   componentDidMount(){
     getData(sessionStorage.getItem('qsst'),sessionStorage.getItem('qssc')).then( results => {
-      console.warn(results);
+      console.warn(results.userPermisions);
+      this.setState({allowedServices:results.userPermisions});
     })
   }
 
@@ -38,16 +39,19 @@ class QssHeader extends React.Component{
             <div style={{margin:'5px'}}>
               <ul className='nav' style={{margin:'0px',padding:'0px'}}>
                 {
+                  this.state.allowedServices.map((mod, index) => 
+                    <li key={index} className='nav-item'>
+                      <NavLink className='nav-link' to={`/module/${mod.moduleId}`} exact title='Inicio' style={{fontWeight:'bold',color:'white'}} activeStyle={{color:'#e8cb75'}} title={mod.moduleDescription}>{mod.moduleName}</NavLink>
+                    </li>
+                  )
                 }
-                <li className='nav-item'>
-                  <NavLink className='nav-link' to='/a' exact title='Inicio' style={{fontWeight:'bold',color:'white'}} activeStyle={{color:'#e8cb75'}}>Inicio</NavLink>
-                </li>
               </ul>
             </div>
           </div>
           <Switch>
-            <Route path='/a' exact={true} strict component= {Res}></Route>
-            <Route path='/b' exact={true} strict component= {Res}></Route>
+            {
+                <Route path='/module/:moduleId' exact={true} strict component= {Res}></Route>
+            }
           </Switch>
         </BrowserRouter>
       </div>
